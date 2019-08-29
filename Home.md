@@ -10,3 +10,7 @@ Aplikasi markopi ini dibangun dengan menggunakan
 3. Workspace untuk flutter berada pada folder **lib**
 4. Untuk menambahkan route dari sebuah class, tambahkan pada file **lib/main.dart**
 5. Seluruh page untuk aplikasi berada dalam folder **lib/pages**
+
+## Often commands
+1. ```flutter pub get``` untuk download dan sync dependensi yang digunakan
+2. ```flutter doctor -v``` untuk checking apakah masih ada dependensi yang harus diinstal
