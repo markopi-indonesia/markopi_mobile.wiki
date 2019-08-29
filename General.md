@@ -1,4 +1,3 @@
-## General
 1. Untuk menambah dan melihat dependensi yang dibutuhkan, bisa dilihat pada file **pubsec.yaml**
 2. Seluruh assets yang digunakan dalam proses development aplikasi ini ada dalam folder **assets**
 3. Workspace untuk flutter berada pada folder **lib**
