@@ -13,7 +13,5 @@
               print('menu is empty');
             }
 
-            return GridView.builder()
+            return GridView.builder(...)
 ```
-
-2. 
