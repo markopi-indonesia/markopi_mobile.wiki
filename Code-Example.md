@@ -6,8 +6,7 @@
 
             List<Menu> listMenu = [];
 
-            snapshot.data.documents
-                .forEach((data) => listMenu.add(Menu.fromSnapshot(data)));
+            snapshot.data.documents.forEach((data) => listMenu.add(Menu.fromSnapshot(data)));
 
             if (listMenu.isEmpty) {
               print('menu is empty');
